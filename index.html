@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Idris - Your Intelligent AC Pet Helper</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@3.18.0/dist/tf.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/web3@1.8.1/dist/web3.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/animejs@3.2.1/lib/anime.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header class="ai-powered">
+            <div class="avatar-container">
+                <div class="avatar">
+                    <i class="fas fa-dog"></i>
+                </div>
+                <div class="ai-badge">AI</div>
+            </div>
+            <h1>Idris <span class="subtitle">Your Intelligent AC Pet Helper</span></h1>
+            <p>The smartest AI-powered AC troubleshooting companion with blockchain rewards!</p>
+            <div class="blockchain-status">
+                <button id="connect-wallet" class="wallet-btn"><i class="fas fa-wallet"></i> Connect Wallet</button>
+                <div id="token-balance" class="token-balance hidden">
+                    <i class="fas fa-coins"></i> <span id="balance-amount">0</span> IDRIS
+                </div>
+            </div>
+        </header>
+        
+        <div class="chat-container">
+            <div id="chat-messages" class="chat-messages">
+                <div class="message bot">
+                    <div class="avatar-small">
+                        <i class="fas fa-dog"></i>
+                    </div>
+                    <div class="message-content">
+                        <p>Woof! Hi there, I'm Idris! *wags tail excitedly* I'm your friendly AC helper pup! How can I help you with your air conditioning today? I'm all ears and paws ready to assist!</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="user-input">
+                <button id="voice-btn" class="voice-btn" title="Voice Input">
+                    <i class="fas fa-microphone"></i>
+                </button>
+                <input type="text" id="user-message" placeholder="Ask Idris a question...">
+                <button id="send-btn"><i class="fas fa-paper-plane"></i></button>
+            </div>
+            
+            <div id="suggested-responses" class="suggested-responses">
+                <button class="suggested-btn">Why is my AC not cooling?</button>
+                <button class="suggested-btn">AC making strange noises</button>
+                <button class="suggested-btn">How to maintain my AC?</button>
+                <button class="suggested-btn">Water leaking from AC</button>
+            </div>
+        </div>
+    </div>
+    
+    <script type="module" src="app.js"></script>
+    
+    <div id="ai-processing" class="ai-processing hidden">
+        <div class="neural-network">
+            <div class="nodes"></div>
+        </div>
+        <p>AI Processing...</p>
+    </div>
+</body>
+</html>
